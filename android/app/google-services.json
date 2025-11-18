@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "883052693211",
+    "project_id": "todolistapp-20d52",
+    "storage_bucket": "todolistapp-20d52.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:883052693211:android:ed879dc9271a80a6332efe",
+        "android_client_info": {
+          "package_name": "com.example.ecommerce_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDfKlK5XAWWoY4Dmc0pGCVHRyXKCEZkKII"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:883052693211:android:e6c3cfd83cff70ef332efe",
+        "android_client_info": {
+          "package_name": "com.example.my_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDfKlK5XAWWoY4Dmc0pGCVHRyXKCEZkKII"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
